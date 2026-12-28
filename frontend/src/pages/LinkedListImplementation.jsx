@@ -3,6 +3,7 @@ import React, { useState } from "react";
 import "./LinkedListImplementation.css";
 
 import SinglyLinkedList from "./linkedlist/SinglyLinkedList";
+import DoublyLinkedList from "./linkedlist/DoublyLinkedList";
 
 function LinkedListImplementation() {
   const [selectedType, setSelectedType] = useState("singly");
@@ -41,12 +42,7 @@ function LinkedListImplementation() {
 
       {selectedType === "singly" && <SinglyLinkedList />}
 
-      {selectedType === "doubly" && (
-        <div className="coming-soon">
-          <h2>Doubly Linked List</h2>
-          <p>Implementation coming soon!</p>
-        </div>
-      )}
+      {selectedType === "doubly" && <DoublyLinkedList />}
 
     </div>
   );
