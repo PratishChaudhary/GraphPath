@@ -231,3 +231,41 @@
     grid-template-columns: repeat(3, 1fr);
   }
 }
+
+.list-selector {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  margin-top: 22px;
+}
+
+.list-selector label {
+  font-weight: 600;
+  color: #475569;
+}
+
+.list-selector select {
+  padding: 11px 16px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  background: white;
+  color: #1e293b;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.list-selector select:focus {
+  outline: 2px solid #94a3b8;
+  outline-offset: 2px;
+}
+
+.coming-soon {
+  max-width: 1250px;
+  margin: auto;
+  padding: 60px 20px;
+  text-align: center;
+  background: white;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+}
